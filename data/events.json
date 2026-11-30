@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-23T14:59:56Z",
+  "generatedAt": "2026-11-30T15:48:19Z",
   "sources": [
     {
       "source": "kglteater.dk",
-      "entries": 584,
+      "entries": 586,
       "stale": false
     },
     {
       "source": "aveny-t.dk",
-      "entries": 158,
+      "entries": 156,
       "stale": false
     },
     {
       "source": "aarhusteater.dk",
-      "entries": 22,
+      "entries": 15,
       "stale": false
     },
     {
@@ -23,22 +23,22 @@
     },
     {
       "source": "vega.dk",
-      "entries": 42,
+      "entries": 40,
       "stale": false
     },
     {
       "source": "drkoncerthuset.dk",
-      "entries": 372,
+      "entries": 369,
       "stale": false
     },
     {
       "source": "ab-b.dk",
-      "entries": 118,
+      "entries": 113,
       "stale": false
     },
     {
       "source": "migogkbh.dk",
-      "entries": 51,
+      "entries": 48,
       "stale": false
     }
   ],
@@ -334,6 +334,26 @@
       "searchKey": "marcus steenberg"
     },
     {
+      "person": "Oliver Gunderskov",
+      "role": "Dansere",
+      "profession": "skuespiller",
+      "production": "Dialog",
+      "venue": "Det Kongelige Teater",
+      "url": "https://www.kglteater.dk/ballet/2627/dialog/",
+      "source": "kglteater.dk",
+      "searchKey": "oliver gunderskov"
+    },
+    {
+      "person": "Sebastian Suhr",
+      "role": "Dansere",
+      "profession": "skuespiller",
+      "production": "Dialog",
+      "venue": "Det Kongelige Teater",
+      "url": "https://www.kglteater.dk/ballet/2627/dialog/",
+      "source": "kglteater.dk",
+      "searchKey": "sebastian suhr"
+    },
+    {
       "person": "Emma McKenzie",
       "role": "Dansere",
       "profession": "skuespiller",
@@ -612,6 +632,16 @@
       "url": "https://www.kglteater.dk/ballet/2627/dialog/",
       "source": "kglteater.dk",
       "searchKey": "paul vidar savarang"
+    },
+    {
+      "person": "Emil Dam Seidel",
+      "role": "Dramaturgi",
+      "profession": "skuespiller",
+      "production": "Dialog",
+      "venue": "Det Kongelige Teater",
+      "url": "https://www.kglteater.dk/ballet/2627/dialog/",
+      "source": "kglteater.dk",
+      "searchKey": "emil dam seidel"
     },
     {
       "person": "Matthew Scott Rogers",
@@ -1314,6 +1344,16 @@
       "searchKey": "noddeknakkeren"
     },
     {
+      "person": "Assembly Hall",
+      "role": "Forestilling",
+      "profession": "skuespiller",
+      "production": "Assembly Hall",
+      "venue": "Det Kongelige Teater",
+      "url": "https://www.kglteater.dk/dans/2627/assembly-hall/",
+      "source": "kglteater.dk",
+      "searchKey": "assembly hall"
+    },
+    {
       "person": "Atmosphere of Decay",
       "role": "Forestilling",
       "profession": "skuespiller",
@@ -1322,16 +1362,6 @@
       "url": "https://www.kglteater.dk/dans/2627/atmosphere-of-decay/",
       "source": "kglteater.dk",
       "searchKey": "atmosphere of decay"
-    },
-    {
-      "person": "JOSEPH_KIDS",
-      "role": "Forestilling",
-      "profession": "skuespiller",
-      "production": "JOSEPH_KIDS",
-      "venue": "Det Kongelige Teater",
-      "url": "https://www.kglteater.dk/dans/2627/joseph_kids/",
-      "source": "kglteater.dk",
-      "searchKey": "joseph_kids"
     },
     {
       "person": "Den Grå Side",
@@ -1614,36 +1644,6 @@
       "searchKey": "sissels jul 26"
     },
     {
-      "person": "Nikolaj Szeps-Znaider",
-      "role": "Violin",
-      "profession": "skuespiller",
-      "production": "Stjernekoncert med Nikolaj Szeps-Znaider",
-      "venue": "Det Kongelige Teater",
-      "url": "https://www.kglteater.dk/koncert/2627/stjernekoncert-med-nikolaj-szeps-znaider/",
-      "source": "kglteater.dk",
-      "searchKey": "nikolaj szeps-znaider"
-    },
-    {
-      "person": "Robert Kulek",
-      "role": "Klaver",
-      "profession": "skuespiller",
-      "production": "Stjernekoncert med Nikolaj Szeps-Znaider",
-      "venue": "Det Kongelige Teater",
-      "url": "https://www.kglteater.dk/koncert/2627/stjernekoncert-med-nikolaj-szeps-znaider/",
-      "source": "kglteater.dk",
-      "searchKey": "robert kulek"
-    },
-    {
-      "person": "Stjernestunder 2026",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "Stjernestunder 2026",
-      "venue": "Det Kongelige Teater",
-      "url": "https://www.kglteater.dk/koncert/2627/stjernestunder-2026/",
-      "source": "kglteater.dk",
-      "searchKey": "stjernestunder 2026"
-    },
-    {
       "person": "Svaneborg Kardyb",
       "role": "Koncert",
       "profession": "musiker",
@@ -1692,6 +1692,16 @@
       "url": "https://www.kglteater.dk/koncert/2728/chris-minh-doky-live-2027/",
       "source": "kglteater.dk",
       "searchKey": "chris minh doky - live 2027"
+    },
+    {
+      "person": "Diana Krall",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Diana Krall",
+      "venue": "Det Kongelige Teater",
+      "url": "https://www.kglteater.dk/koncert/2728/diana-krall/",
+      "source": "kglteater.dk",
+      "searchKey": "diana krall"
     },
     {
       "person": "Joakim Hallin",
@@ -5534,6 +5544,16 @@
       "searchKey": "janus jensen"
     },
     {
+      "person": "Riget 2.0",
+      "role": "Forestilling",
+      "profession": "skuespiller",
+      "production": "Riget 2.0",
+      "venue": "Det Kongelige Teater",
+      "url": "https://www.kglteater.dk/skuespil/2627/riget-20/",
+      "source": "kglteater.dk",
+      "searchKey": "riget 2.0"
+    },
+    {
       "person": "Lars Mikkelsen",
       "role": "Hamm",
       "profession": "skuespiller",
@@ -5744,14 +5764,14 @@
       "searchKey": "oskar salvatore"
     },
     {
-      "person": "Mads Emil Duelund Hansen",
+      "person": "Mads Emil Duelund",
       "role": "Performer",
       "profession": "skuespiller",
       "production": "Troja (Dyrehaven)",
       "venue": "Det Kongelige Teater",
       "url": "https://www.kglteater.dk/skuespil/2627/troja-dyrehaven/",
       "source": "kglteater.dk",
-      "searchKey": "mads emil duelund hansen"
+      "searchKey": "mads emil duelund"
     },
     {
       "person": "Troels Graakjær",
@@ -5824,14 +5844,14 @@
       "searchKey": "melker sorensen"
     },
     {
-      "person": "Mads Emil Duelund Hansen",
+      "person": "Mads Emil Duelund",
       "role": "Kamp- og stuntkoreografi",
       "profession": "skuespiller",
       "production": "Troja (Dyrehaven)",
       "venue": "Det Kongelige Teater",
       "url": "https://www.kglteater.dk/skuespil/2627/troja-dyrehaven/",
       "source": "kglteater.dk",
-      "searchKey": "mads emil duelund hansen"
+      "searchKey": "mads emil duelund"
     },
     {
       "person": "Jonas Bøgh",
@@ -6594,16 +6614,6 @@
       "searchKey": "koncert i kulissen: faber"
     },
     {
-      "person": "KONCERT I KULISSEN: LUEENAS",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "KONCERT I KULISSEN: LUEENAS",
-      "venue": "Aveny-T",
-      "url": "https://www.aveny-t.dk/forestillinger/koncert-i-kulissen-lueenas",
-      "source": "aveny-t.dk",
-      "searchKey": "koncert i kulissen: lueenas"
-    },
-    {
       "person": "KONCERT I KULISSEN: PORTAL PETS",
       "role": "Koncert",
       "profession": "musiker",
@@ -6622,16 +6632,6 @@
       "url": "https://www.aveny-t.dk/forestillinger/koncert-i-kulissen-skt-delarge",
       "source": "aveny-t.dk",
       "searchKey": "koncert i kulissen: skt. delarge"
-    },
-    {
-      "person": "KONCERT MED JULIE PAVON (CPH STAGE)",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "KONCERT MED JULIE PAVON (CPH STAGE)",
-      "venue": "Aveny-T",
-      "url": "https://www.aveny-t.dk/forestillinger/koncert-med-julie-pavon-ifm-kvinde-kend-din-krop",
-      "source": "aveny-t.dk",
-      "searchKey": "koncert med julie pavon (cph stage)"
     },
     {
       "person": "LANGBORDSMIDDAG (TILKØB TIL DA SISSE MØDTE BISSE)",
@@ -7514,16 +7514,6 @@
       "searchKey": "rodfastet"
     },
     {
-      "person": "Snehvide - en beauty-horror musical",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "Snehvide - en beauty-horror musical",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/snehvide-en-beauty-horror-musical",
-      "source": "aarhusteater.dk",
-      "searchKey": "snehvide - en beauty-horror musical"
-    },
-    {
       "person": "HVAD BLEV DER AF BABY JANE?",
       "role": "Forestilling (ingen rolleliste tilgængelig)",
       "profession": "skuespiller",
@@ -7564,16 +7554,6 @@
       "searchKey": "leslie"
     },
     {
-      "person": "Eksistens",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "Eksistens",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/eksistens",
-      "source": "aarhusteater.dk",
-      "searchKey": "eksistens"
-    },
-    {
       "person": "Julekoncert med Aarhus Teaters Kor",
       "role": "Forestilling (ingen rolleliste tilgængelig)",
       "profession": "skuespiller",
@@ -7584,24 +7564,14 @@
       "searchKey": "julekoncert med arhus teaters kor"
     },
     {
-      "person": "Syng med",
+      "person": "Koncert med Aarhus Teaters Kor",
       "role": "Forestilling (ingen rolleliste tilgængelig)",
       "profession": "skuespiller",
-      "production": "Syng med",
+      "production": "Koncert med Aarhus Teaters Kor",
       "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/syng-fra-hoejskolesangbogen",
+      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/koncert-med-aarhus-teaters-kor",
       "source": "aarhusteater.dk",
-      "searchKey": "syng med"
-    },
-    {
-      "person": "STUDIO Saloner",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "STUDIO Saloner",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/studiosalon2627",
-      "source": "aarhusteater.dk",
-      "searchKey": "studio saloner"
+      "searchKey": "koncert med arhus teaters kor"
     },
     {
       "person": "SOLO",
@@ -7624,56 +7594,6 @@
       "searchKey": "faust"
     },
     {
-      "person": "ILT Festival",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "ILT Festival",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/ilt-festival",
-      "source": "aarhusteater.dk",
-      "searchKey": "ilt festival"
-    },
-    {
-      "person": "Teaterkoncert Thomas Helmig 2027",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "Teaterkoncert Thomas Helmig 2027",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/teaterkoncert-thomas-helmig-2027",
-      "source": "aarhusteater.dk",
-      "searchKey": "teaterkoncert thomas helmig 2027"
-    },
-    {
-      "person": "Ekstra Arrangementer",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "Ekstra Arrangementer",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/ekstra-arrangementer",
-      "source": "aarhusteater.dk",
-      "searchKey": "ekstra arrangementer"
-    },
-    {
-      "person": "Rundvisning på teatret",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "Rundvisning på teatret",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/rundvisning-paa-teatret",
-      "source": "aarhusteater.dk",
-      "searchKey": "rundvisning pa teatret"
-    },
-    {
-      "person": "Forpremierer",
-      "role": "Forestilling (ingen rolleliste tilgængelig)",
-      "profession": "skuespiller",
-      "production": "Forpremierer",
-      "venue": "Aarhus Teater",
-      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/forpremierer",
-      "source": "aarhusteater.dk",
-      "searchKey": "forpremierer"
-    },
-    {
       "person": "Forsamlingshuset",
       "role": "Forestilling (ingen rolleliste tilgængelig)",
       "profession": "skuespiller",
@@ -7682,6 +7602,16 @@
       "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/forsamlingshuset",
       "source": "aarhusteater.dk",
       "searchKey": "forsamlingshuset"
+    },
+    {
+      "person": "Eksistens",
+      "role": "Forestilling (ingen rolleliste tilgængelig)",
+      "profession": "skuespiller",
+      "production": "Eksistens",
+      "venue": "Aarhus Teater",
+      "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/eksistens",
+      "source": "aarhusteater.dk",
+      "searchKey": "eksistens"
     },
     {
       "person": "Siv Misund",
@@ -8294,276 +8224,6 @@
       "searchKey": "ingrid moller hedegard"
     },
     {
-      "person": "Only The Poets",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Only The Poets",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/only-the-poets-2026-11-23",
-      "source": "vega.dk",
-      "searchKey": "only the pots"
-    },
-    {
-      "person": "Alex Spencer ",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Only The Poets",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/only-the-poets-2026-11-23",
-      "source": "vega.dk",
-      "searchKey": "alex spencer "
-    },
-    {
-      "person": "Faux Real ",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Faux Real ",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/faux-real-2026-11-23",
-      "source": "vega.dk",
-      "searchKey": "faux real "
-    },
-    {
-      "person": "dance arts center ",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Faux Real ",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/faux-real-2026-11-23",
-      "source": "vega.dk",
-      "searchKey": "dance arts center "
-    },
-    {
-      "person": "Amistat",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Amistat",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/amistat-2026-11-24",
-      "source": "vega.dk",
-      "searchKey": "amistat"
-    },
-    {
-      "person": "The Franklin Electric",
-      "role": "Support ",
-      "profession": "musiker",
-      "production": "Amistat",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/amistat-2026-11-24",
-      "source": "vega.dk",
-      "searchKey": "the franklin electric"
-    },
-    {
-      "person": "Ana Juel ",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Ana Juel ",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/ana-juel-2026-11-25",
-      "source": "vega.dk",
-      "searchKey": "ana juel "
-    },
-    {
-      "person": "MILA + DEEJADE",
-      "role": "Support ",
-      "profession": "musiker",
-      "production": "Ana Juel ",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/ana-juel-2026-11-25",
-      "source": "vega.dk",
-      "searchKey": "mila + deejade"
-    },
-    {
-      "person": "Dahlin",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Dahlin",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/dahlin-2026-11-25",
-      "source": "vega.dk",
-      "searchKey": "dahlin"
-    },
-    {
-      "person": "Marius",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Dahlin",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/dahlin-2026-11-25",
-      "source": "vega.dk",
-      "searchKey": "marius"
-    },
-    {
-      "person": "Chelsea Wolfe",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Chelsea Wolfe",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/chelsea-wolfe-2026-11-25",
-      "source": "vega.dk",
-      "searchKey": "chelsea wolfe"
-    },
-    {
-      "person": "Sarah Julia",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Sarah Julia",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/sarah-julia-2026-11-26",
-      "source": "vega.dk",
-      "searchKey": "sarah julia"
-    },
-    {
-      "person": "Kaya",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Sarah Julia",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/sarah-julia-2026-11-26",
-      "source": "vega.dk",
-      "searchKey": "kaya"
-    },
-    {
-      "person": "Allan Olsen & Det Sidste Slæng",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Allan Olsen & Det Sidste Slæng",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/allan-olsen-and-det-sidste-slaeng-2026-11-26",
-      "source": "vega.dk",
-      "searchKey": "allan olsen & det sidste slang"
-    },
-    {
-      "person": "Mallemuk",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Allan Olsen & Det Sidste Slæng",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/allan-olsen-and-det-sidste-slaeng-2026-11-26",
-      "source": "vega.dk",
-      "searchKey": "mallemuk"
-    },
-    {
-      "person": "NP York ",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "NP York ",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/np-york-2026-11-26",
-      "source": "vega.dk",
-      "searchKey": "np york "
-    },
-    {
-      "person": "Samuel Nicholson ",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "NP York ",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/np-york-2026-11-26",
-      "source": "vega.dk",
-      "searchKey": "samuel nicholson "
-    },
-    {
-      "person": "Kunst på Barsel",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Kunst på Barsel",
-      "venue": "VEGA Lounge",
-      "url": "https://vega.dk/en/event/kunst-pa-barsel-2026-11-27",
-      "source": "vega.dk",
-      "searchKey": "kunst pa barsel"
-    },
-    {
-      "person": "Downtown July",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Downtown July",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/downtown-july-2026-11-28",
-      "source": "vega.dk",
-      "searchKey": "downtown july"
-    },
-    {
-      "person": "BJØRG",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Downtown July",
-      "venue": "Lille VEGA",
-      "url": "https://vega.dk/en/event/downtown-july-2026-11-28",
-      "source": "vega.dk",
-      "searchKey": "bjorg"
-    },
-    {
-      "person": "Carpark North",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Carpark North",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/carpark-north-2026-11-28",
-      "source": "vega.dk",
-      "searchKey": "carpark north"
-    },
-    {
-      "person": "Yaeger ",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Yaeger ",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/yaeger-2026-11-28",
-      "source": "vega.dk",
-      "searchKey": "yager "
-    },
-    {
-      "person": "mikey",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Yaeger ",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/yaeger-2026-11-28",
-      "source": "vega.dk",
-      "searchKey": "mikey"
-    },
-    {
-      "person": "Chloe Slater",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Chloe Slater",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/chloe-slater-2026-11-29",
-      "source": "vega.dk",
-      "searchKey": "chlo slater"
-    },
-    {
-      "person": "Laura Amelia",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Chloe Slater",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/chloe-slater-2026-11-29",
-      "source": "vega.dk",
-      "searchKey": "laura amelia"
-    },
-    {
-      "person": "Arlo Parks",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Arlo Parks",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/arlo-parks-2026-11-29",
-      "source": "vega.dk",
-      "searchKey": "arlo parks"
-    },
-    {
-      "person": "BAIRD ",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Arlo Parks",
-      "venue": "Store VEGA",
-      "url": "https://vega.dk/en/event/arlo-parks-2026-11-29",
-      "source": "vega.dk",
-      "searchKey": "baird "
-    },
-    {
       "person": "Artemas",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -8624,6 +8284,16 @@
       "searchKey": "lord siva"
     },
     {
+      "person": "Yangze",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Lord Siva",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/lord-siva-2026-12-03",
+      "source": "vega.dk",
+      "searchKey": "yangze"
+    },
+    {
       "person": "NORDIC PLUS",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -8632,6 +8302,26 @@
       "url": "https://vega.dk/en/event/nordic-plus-2026-12-03",
       "source": "vega.dk",
       "searchKey": "nordic plus"
+    },
+    {
+      "person": "Asta Norr",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Asta Norr",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/asta-norr-2026-12-05",
+      "source": "vega.dk",
+      "searchKey": "asta norr"
+    },
+    {
+      "person": "Anabel",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Asta Norr",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/asta-norr-2026-12-05",
+      "source": "vega.dk",
+      "searchKey": "anabel"
     },
     {
       "person": "ROYA",
@@ -8674,26 +8364,6 @@
       "searchKey": "scout powell"
     },
     {
-      "person": "Asta Norr",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Asta Norr",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/asta-norr-2026-12-05",
-      "source": "vega.dk",
-      "searchKey": "asta norr"
-    },
-    {
-      "person": "Anabel",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Asta Norr",
-      "venue": "Ideal Bar",
-      "url": "https://vega.dk/en/event/asta-norr-2026-12-05",
-      "source": "vega.dk",
-      "searchKey": "anabel"
-    },
-    {
       "person": "TROLD for børn",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -8714,154 +8384,244 @@
       "searchKey": "chris burton"
     },
     {
-      "person": "Zoltán Despond & Vesselin Stanev",
-      "role": "Medvirkende",
+      "person": "Wynd",
+      "role": "Support",
       "profession": "musiker",
-      "production": "Zoltan Despond & Vesselin Stanev",
-      "venue": "Studie 3",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/zoltan-despond-vesselin-stanev/zoltan-despond-vesselin-stanev/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "zoltan despond & vesselin stanev"
+      "production": "Chris Burton",
+      "venue": "Lille VEGA",
+      "url": "https://vega.dk/en/event/chris-burton-2026-12-08",
+      "source": "vega.dk",
+      "searchKey": "wynd"
     },
     {
-      "person": "DR Symfoniorkestret",
-      "role": "Medvirkende",
+      "person": "Junior Brown",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "It's Actually Christmas",
-      "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/its-actually-christmas/its-actually-christmas-at-the-symphony-3/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "dr symfoniorkestret"
+      "production": "Junior Brown",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/junior-brown-2026-12-09",
+      "source": "vega.dk",
+      "searchKey": "junior brown"
     },
     {
-      "person": "Eva Dahlgren",
-      "role": "Koncert",
+      "person": "Malathy Cecilia",
+      "role": "Support",
       "profession": "musiker",
-      "production": "Eva Dahlgren",
-      "venue": "Studie 2",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/eva-dahlgren/eva-dahlgren/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "eva dahlgren"
+      "production": "Junior Brown",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/junior-brown-2026-12-09",
+      "source": "vega.dk",
+      "searchKey": "malathy cecilia"
     },
     {
-      "person": "20_14 Assembly",
-      "role": "Koncert",
+      "person": "Berg",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "20_14 Assembly",
-      "venue": "Studie 3",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/20_14-assembly/20_14-assembly-clarissa-connelly-mija-milovic-henriette-motzfeldt-caecilie-trier-og-rune-kielsgaard-en-aften-med-fri-improvisation/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "20_14 assembly"
+      "production": "Berg",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/berg-2026-12-09",
+      "source": "vega.dk",
+      "searchKey": "berg"
     },
     {
-      "person": "DR Symfoniorkestret",
-      "role": "Medvirkende",
+      "person": "Ashes of Billy",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "It's Actually Christmas",
-      "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/its-actually-christmas/its-actually-christmas-at-the-symphony/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "dr symfoniorkestret"
+      "production": "Ashes of Billy",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/ashes-of-billy-2026-12-10",
+      "source": "vega.dk",
+      "searchKey": "ashes of billy"
     },
     {
-      "person": "DR Symfoniorkestret",
-      "role": "Medvirkende",
+      "person": "Narrow + Lucy on The Moon",
+      "role": "Support",
       "profession": "musiker",
-      "production": "It's Actually Christmas",
-      "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/its-actually-christmas/its-actually-christmas-at-the-symphony-1/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "dr symfoniorkestret"
+      "production": "Ashes of Billy",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/ashes-of-billy-2026-12-10",
+      "source": "vega.dk",
+      "searchKey": "narrow + lucy on the moon"
     },
     {
-      "person": "DR Vokalensemblet",
-      "role": "Medvirkende",
-      "profession": "orkester",
-      "production": "Fantastiske stemmer",
-      "venue": "Trinitatis Kirke, København",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/fantastiske-stemmer/fantastiske-stemmer-20-aars-hoejdepunkter/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "dr vokalensemblet"
+      "person": "Holdo",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Holdo",
+      "venue": "Lille VEGA",
+      "url": "https://vega.dk/en/event/holdo-2026-12-10",
+      "source": "vega.dk",
+      "searchKey": "holdo"
     },
     {
-      "person": "Martina Batič",
-      "role": "Dirigent",
+      "person": "Skammerens Døtre",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "Fantastiske stemmer",
-      "venue": "Trinitatis Kirke, København",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/fantastiske-stemmer/fantastiske-stemmer-20-aars-hoejdepunkter/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "martina batic"
+      "production": "Skammerens Døtre",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/skammerens-dotre-2026-12-11",
+      "source": "vega.dk",
+      "searchKey": "skammerens dotre"
     },
     {
-      "person": "Bifald",
-      "role": "Koncert",
+      "person": "Esther Osei ",
+      "role": "Support",
       "profession": "musiker",
-      "production": "Bifald",
-      "venue": "Studie 3",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/bifald/bifald/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "bifald"
+      "production": "Skammerens Døtre",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/skammerens-dotre-2026-12-11",
+      "source": "vega.dk",
+      "searchKey": "esther osei "
     },
     {
-      "person": "DR Symfoniorkestret",
-      "role": "Medvirkende",
+      "person": "Standart",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "It's Actually Christmas",
-      "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/its-actually-christmas/its-actually-christmas-at-the-symphony-2/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "dr symfoniorkestret"
+      "production": "Standart",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/standart-2026-12-12",
+      "source": "vega.dk",
+      "searchKey": "standart"
     },
     {
-      "person": "Tori Kelly",
-      "role": "Koncert",
+      "person": "Slalum",
+      "role": "Special Guest",
       "profession": "musiker",
-      "production": "Tori Kelly",
-      "venue": "Studie 2",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/tori-kelly/tori-kelly-god-must-really-love-me-europe-tour/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "tori kelly"
+      "production": "Standart",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/standart-2026-12-12",
+      "source": "vega.dk",
+      "searchKey": "slalum"
     },
     {
-      "person": "Børstes Juleshow 2026",
-      "role": "Medvirkende",
+      "person": "Malk De Koijn - Extra concert",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "Børstes store julefest",
-      "venue": "Studie 1",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/boerstes-store-julefest/boerstes-store-julefest-12/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "borstes juleshow 2026"
+      "production": "Malk De Koijn - Extra concert",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/malk-de-koijn-extra-concert-2026-12-12",
+      "source": "vega.dk",
+      "searchKey": "malk de koijn - extra concert"
     },
     {
-      "person": "Børstes Juleshow 2026",
-      "role": "Medvirkende",
+      "person": "Adlyd",
+      "role": "Suppor",
       "profession": "musiker",
-      "production": "Børstes store julefest",
-      "venue": "Studie 1",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/boerstes-store-julefest/boerstes-store-julefest-13/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "borstes juleshow 2026"
+      "production": "Malk De Koijn - Extra concert",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/malk-de-koijn-extra-concert-2026-12-12",
+      "source": "vega.dk",
+      "searchKey": "adlyd"
     },
     {
-      "person": "Børstes Juleshow 2026",
-      "role": "Medvirkende",
+      "person": "USERS",
+      "role": "Hovednavn",
       "profession": "musiker",
-      "production": "Børstes store julefest",
-      "venue": "Studie 1",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/boerstes-store-julefest/boerstes-store-julefest-14/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "borstes juleshow 2026"
+      "production": "USERS",
+      "venue": "Lille VEGA",
+      "url": "https://vega.dk/en/event/users-2026-12-12",
+      "source": "vega.dk",
+      "searchKey": "users"
     },
     {
-      "person": "When Saints Go Machine",
-      "role": "Koncert",
+      "person": "The Family Men",
+      "role": "Support",
       "profession": "musiker",
-      "production": "When Saints Go Machine",
-      "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2026/when-saints-go-machine/when-saints-go-machine-2-ekstrakoncert/",
-      "source": "drkoncerthuset.dk",
-      "searchKey": "when saints go machine"
+      "production": "USERS",
+      "venue": "Lille VEGA",
+      "url": "https://vega.dk/en/event/users-2026-12-12",
+      "source": "vega.dk",
+      "searchKey": "the family men"
+    },
+    {
+      "person": "Cory Wong",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Cory Wong",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/cory-wong-2026-12-13",
+      "source": "vega.dk",
+      "searchKey": "cory wong"
+    },
+    {
+      "person": "Cory Wong",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Cory Wong",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/cory-wong-2026-12-14",
+      "source": "vega.dk",
+      "searchKey": "cory wong"
+    },
+    {
+      "person": "Thomas Dybdahl",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Thomas Dybdahl",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/thomas-dybdahl-2026-12-15",
+      "source": "vega.dk",
+      "searchKey": "thomas dybdahl"
+    },
+    {
+      "person": "Beharie Solo",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Thomas Dybdahl",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/thomas-dybdahl-2026-12-15",
+      "source": "vega.dk",
+      "searchKey": "beharie solo"
+    },
+    {
+      "person": "Infernal",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Infernal",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/infernal-2026-12-17",
+      "source": "vega.dk",
+      "searchKey": "infernal"
+    },
+    {
+      "person": "The Ocean ",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "The Ocean ",
+      "venue": "Lille VEGA",
+      "url": "https://vega.dk/en/event/the-ocean-2026-12-18",
+      "source": "vega.dk",
+      "searchKey": "the ocean "
+    },
+    {
+      "person": "Hypno5e + Pothamus",
+      "role": "Special Guests",
+      "profession": "musiker",
+      "production": "The Ocean ",
+      "venue": "Lille VEGA",
+      "url": "https://vega.dk/en/event/the-ocean-2026-12-18",
+      "source": "vega.dk",
+      "searchKey": "hypno5e + pothamus"
+    },
+    {
+      "person": "Papa's Got a Brand New Bag",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Papa's Got a Brand New Bag",
+      "venue": "Ideal Bar",
+      "url": "https://vega.dk/en/event/papas-got-a-brand-new-bag-2026-12-18",
+      "source": "vega.dk",
+      "searchKey": "papa's got a brand new bag"
+    },
+    {
+      "person": "Infernal",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Infernal",
+      "venue": "Store VEGA",
+      "url": "https://vega.dk/en/event/infernal-2026-12-18",
+      "source": "vega.dk",
+      "searchKey": "infernal"
     },
     {
       "person": "Finn Askew",
@@ -10354,6 +10114,16 @@
       "searchKey": "danmarks underholdningsorkester hylder kim larsen"
     },
     {
+      "person": "Kelly Moran",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Kelly Moran",
+      "venue": "Studie 3",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/kelly-moran/kelly-moran/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "kelly moran"
+    },
+    {
       "person": "Danmarks Underholdningsorkester hylder Kim Larsen",
       "role": "Koncert",
       "profession": "orkester",
@@ -10694,6 +10464,16 @@
       "searchKey": "daniel sloss: bitter"
     },
     {
+      "person": "Saint Etienne",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Saint Etienne",
+      "venue": "Studie 2",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/saint-etienne/saint-etienne/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "saint etienne"
+    },
+    {
       "person": "Daniel Sloss: Bitter",
       "role": "Koncert",
       "profession": "musiker",
@@ -10984,6 +10764,16 @@
       "searchKey": "charlotte rowan"
     },
     {
+      "person": "Isak Danielson",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Isak Danielson",
+      "venue": "Studie 2",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/isak-danielson/isak-danielson/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "isak danielson"
+    },
+    {
       "person": "DR Pigekoret",
       "role": "Medvirkende",
       "profession": "musiker",
@@ -11208,7 +10998,7 @@
       "role": "Koncert",
       "profession": "musiker",
       "production": "Saul Williams",
-      "venue": "Studie 2",
+      "venue": "Studie 3",
       "url": "https://www.drkoncerthuset.dk/kalender/2027/saul-williams/saul-williams-leap-life-tour/",
       "source": "drkoncerthuset.dk",
       "searchKey": "saul williams"
@@ -11322,6 +11112,16 @@
       "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-pigekorets-foraar-viborg/dr-pigekorets-foraar-1/",
       "source": "drkoncerthuset.dk",
       "searchKey": "charlotte rowan"
+    },
+    {
+      "person": "August Høyen med Danmarks Underholdningsorkester",
+      "role": "Koncert",
+      "profession": "orkester",
+      "production": "August Høyen med Danmarks Underholdningsorkester",
+      "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/august-hoeyen-med-danmarks-underholdningsorkester/august-hoeyen-med-danmarks-underholdningsorkester/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "august hoyen med danmarks underholdningsorkester"
     },
     {
       "person": "Brimheim",
@@ -12164,6 +11964,16 @@
       "searchKey": "din koncert med dr pigekoret"
     },
     {
+      "person": "DR Korskolen",
+      "role": "Medvirkende",
+      "profession": "musiker",
+      "production": "Syng min ven!",
+      "venue": "Christians Kirke",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/syng-min-ven/syng-min-ven-familiekoncert-med-dr-boernekoret/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "dr korskolen"
+    },
+    {
       "person": "Mitsuko Uchida - Léonie Sonnings Musikpris 2027",
       "role": "Koncert",
       "profession": "musiker",
@@ -12234,6 +12044,16 @@
       "searchKey": "marcus creed"
     },
     {
+      "person": "Lucy Darling",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Lucy Darling",
+      "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/lucy-darling/lucy-darling/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "lucy darling"
+    },
+    {
       "person": "Dirty Projectors (solo)",
       "role": "Koncert",
       "profession": "musiker",
@@ -12252,6 +12072,16 @@
       "url": "https://www.drkoncerthuset.dk/kalender/2027/beethoven-orkestret-bonn/beethoven-orkestret-bonn-kaftan-shirinyan-og-beethoven/",
       "source": "drkoncerthuset.dk",
       "searchKey": "beethoven orkestret bonn: kaftan, shirinyan og beethoven"
+    },
+    {
+      "person": "Copenhagen Jazz Festival",
+      "role": "Medvirkende",
+      "profession": "musiker",
+      "production": "Christopher Cross",
+      "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/christopher-cross/christopher-cross-cjf-2027/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "copenhagen jazz festival"
     },
     {
       "person": "Beth Gibbons",
@@ -12327,9 +12157,9 @@
       "person": "DR Symfoniorkestret",
       "role": "Medvirkende",
       "profession": "musiker",
-      "production": "Oh Land & DR Symfoniorkestret",
+      "production": "DR Symfoniorkestret & Oh Land",
       "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2027/oh-land-dr-symfoniorkestret/oh-land-dr-symfoniorkestret-aarstiderne-som-aldrig-foer/",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-symfoniorkestret-oh-land/dr-symfoniorkestret-oh-land-aarstiderne-som-aldrig-foer/",
       "source": "drkoncerthuset.dk",
       "searchKey": "dr symfoniorkestret"
     },
@@ -12347,9 +12177,9 @@
       "person": "DR Symfoniorkestret",
       "role": "Medvirkende",
       "profession": "musiker",
-      "production": "Oh Land & DR Symfoniorkestret",
+      "production": "DR Symfoniorkestret & Oh Land",
       "venue": "Koncertsalen",
-      "url": "https://www.drkoncerthuset.dk/kalender/2027/oh-land-dr-symfoniorkestret/oh-land-dr-symfoniorkestret-aarstiderne-som-aldrig-foer-1/",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/dr-symfoniorkestret-oh-land/dr-symfoniorkestret-oh-land-aarstiderne-som-aldrig-foer-1/",
       "source": "drkoncerthuset.dk",
       "searchKey": "dr symfoniorkestret"
     },
@@ -12389,6 +12219,16 @@
       "profession": "musiker",
       "production": "Milling & Molbech - Madonna",
       "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/milling-molbech-madonna/milling-molbech-madonna-historien-bag-musikken-du-elsker-ekstrakoncert/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "milling & molbech - madonna"
+    },
+    {
+      "person": "Milling & Molbech - Madonna",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Milling & Molbech - Madonna",
+      "venue": "Koncertsalen",
       "url": "https://www.drkoncerthuset.dk/kalender/2027/milling-molbech-madonna/milling-molbech-madonna-historien-bag-musikken-du-elsker/",
       "source": "drkoncerthuset.dk",
       "searchKey": "milling & molbech - madonna"
@@ -12414,6 +12254,16 @@
       "searchKey": "ministry of sound classical"
     },
     {
+      "person": "Jacob Dinesen",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Jacob Dinesen",
+      "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/jacob-dinesen/jacob-dinesen-live-efteraar-2027/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "jacob dinesen"
+    },
+    {
       "person": "Peter Øvig",
       "role": "Koncert",
       "profession": "musiker",
@@ -12424,6 +12274,26 @@
       "searchKey": "peter ovig"
     },
     {
+      "person": "Lucky Lo",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Lucky Lo",
+      "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/lucky-lo/lucky-lo/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "lucky lo"
+    },
+    {
+      "person": "Requiem",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Requiem",
+      "venue": "Koncertsalen",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/requiem/requiem-mozarts-mytiske-doedsmesse-og-kunzens-hyldest-til-livet/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "requiem"
+    },
+    {
       "person": "Rasmus Lyberth",
       "role": "Koncert",
       "profession": "musiker",
@@ -12432,6 +12302,16 @@
       "url": "https://www.drkoncerthuset.dk/kalender/2027/rasmus-lyberth/rasmus-lyberth-stilhedens-aand/",
       "source": "drkoncerthuset.dk",
       "searchKey": "rasmus lyberth"
+    },
+    {
+      "person": "Når du er med Juletour",
+      "role": "Medvirkende",
+      "profession": "musiker",
+      "production": "VILMA",
+      "venue": "Studie 2",
+      "url": "https://www.drkoncerthuset.dk/kalender/2027/vilma/vilma-naar-du-er-med-juletour/",
+      "source": "drkoncerthuset.dk",
+      "searchKey": "nar du er med juletour"
     },
     {
       "person": "Acid Arab",
@@ -12514,16 +12394,6 @@
       "searchKey": "asger"
     },
     {
-      "person": "Bi-2",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Bi-2",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/bi-2/",
-      "source": "ab-b.dk",
-      "searchKey": "bi-2"
-    },
-    {
       "person": "Bloodred Hourglass",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -12572,6 +12442,36 @@
       "url": "https://ab-b.dk/k/boy-with-apple/",
       "source": "ab-b.dk",
       "searchKey": "sasha cay"
+    },
+    {
+      "person": "Carcass",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Carcass",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/carcass/",
+      "source": "ab-b.dk",
+      "searchKey": "carcass"
+    },
+    {
+      "person": "Rotten Sound",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Carcass",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/carcass/",
+      "source": "ab-b.dk",
+      "searchKey": "rotten sound"
+    },
+    {
+      "person": "BAT",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Carcass",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/carcass/",
+      "source": "ab-b.dk",
+      "searchKey": "bat"
     },
     {
       "person": "Cooper Alan",
@@ -12672,16 +12572,6 @@
       "url": "https://ab-b.dk/k/den-tid-paa-aaret-vol-1/",
       "source": "ab-b.dk",
       "searchKey": "den tid pa aret vol: 1"
-    },
-    {
-      "person": "Dodo & The Dodo’s",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Dodo & The Dodo’s",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/dodo-and-the-dodos/",
-      "source": "ab-b.dk",
-      "searchKey": "dodo & the dodo’s"
     },
     {
       "person": "Dragonforce",
@@ -12922,16 +12812,6 @@
       "url": "https://ab-b.dk/k/holly-humberstone/",
       "source": "ab-b.dk",
       "searchKey": "tba"
-    },
-    {
-      "person": "In Gowan Ring + Adaya",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "In Gowan Ring + Adaya",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/in-gowan-ring-adaya/",
-      "source": "ab-b.dk",
-      "searchKey": "in gowan ring + adaya"
     },
     {
       "person": "James Marriott",
@@ -13254,6 +13134,16 @@
       "searchKey": "rage again"
     },
     {
+      "person": "Bloody Dice",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Rage Again",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/rage-again/",
+      "source": "ab-b.dk",
+      "searchKey": "bloody dice"
+    },
+    {
       "person": "Rockers By Choice",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -13262,46 +13152,6 @@
       "url": "https://ab-b.dk/k/rockers-by-choice/",
       "source": "ab-b.dk",
       "searchKey": "rockers by choice"
-    },
-    {
-      "person": "Rusk X BETA No. 4",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Rusk X BETA No. 4",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/rusk-x-beta-no-4/",
-      "source": "ab-b.dk",
-      "searchKey": "rusk x beta no. 4"
-    },
-    {
-      "person": "Tilvidør",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Rusk X BETA No. 4",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/rusk-x-beta-no-4/",
-      "source": "ab-b.dk",
-      "searchKey": "tilvidor"
-    },
-    {
-      "person": "Shark Attack",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Rusk X BETA No. 4",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/rusk-x-beta-no-4/",
-      "source": "ab-b.dk",
-      "searchKey": "shark attack"
-    },
-    {
-      "person": "Nebel",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Rusk X BETA No. 4",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/rusk-x-beta-no-4/",
-      "source": "ab-b.dk",
-      "searchKey": "nebel"
     },
     {
       "person": "Saga",
@@ -13344,36 +13194,6 @@
       "searchKey": "ski: zanjani, willow, micass & $ly"
     },
     {
-      "person": "Strychnos – Album tour",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "Strychnos – Album tour",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/strychnos-album-tour/",
-      "source": "ab-b.dk",
-      "searchKey": "strychnos – album tour"
-    },
-    {
-      "person": "Sepulchral Curse",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Strychnos – Album tour",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/strychnos-album-tour/",
-      "source": "ab-b.dk",
-      "searchKey": "sepulchral curse"
-    },
-    {
-      "person": "Corpseified",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "Strychnos – Album tour",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/strychnos-album-tour/",
-      "source": "ab-b.dk",
-      "searchKey": "corpseified"
-    },
-    {
       "person": "Svartsot",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -13404,24 +13224,14 @@
       "searchKey": "tarja turunen"
     },
     {
-      "person": "The Hardkiss",
+      "person": "The Mavericks and Friends",
       "role": "Hovednavn",
       "profession": "musiker",
-      "production": "The Hardkiss",
+      "production": "The Mavericks and Friends",
       "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/the-hardkiss/",
+      "url": "https://ab-b.dk/k/the-mavericks-and-friends/",
       "source": "ab-b.dk",
-      "searchKey": "the hardkiss"
-    },
-    {
-      "person": "Felin",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "The Hardkiss",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/the-hardkiss/",
-      "source": "ab-b.dk",
-      "searchKey": "felin"
+      "searchKey": "the mavericks and friends"
     },
     {
       "person": "The Meffs",
@@ -13442,26 +13252,6 @@
       "url": "https://ab-b.dk/k/the-pineapple-thief/",
       "source": "ab-b.dk",
       "searchKey": "the pineapple thief"
-    },
-    {
-      "person": "This House",
-      "role": "Hovednavn",
-      "profession": "musiker",
-      "production": "This House",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/this-house/",
-      "source": "ab-b.dk",
-      "searchKey": "this house"
-    },
-    {
-      "person": "Emil Palme",
-      "role": "Support",
-      "profession": "musiker",
-      "production": "This House",
-      "venue": "Amager Bio",
-      "url": "https://ab-b.dk/k/this-house/",
-      "source": "ab-b.dk",
-      "searchKey": "emil palme"
     },
     {
       "person": "Thomas Ove",
@@ -13544,6 +13334,16 @@
       "searchKey": "malformed"
     },
     {
+      "person": "Warhammer",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Warhammer",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/warhammer/",
+      "source": "ab-b.dk",
+      "searchKey": "warhammer"
+    },
+    {
       "person": "Warhaus",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -13594,6 +13394,26 @@
       "searchKey": "tribal gaze"
     },
     {
+      "person": "Wilco",
+      "role": "Hovednavn",
+      "profession": "musiker",
+      "production": "Wilco",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/wilco/",
+      "source": "ab-b.dk",
+      "searchKey": "wilco"
+    },
+    {
+      "person": "Pratt & Moody",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Wilco",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/wilco/",
+      "source": "ab-b.dk",
+      "searchKey": "pratt & moody"
+    },
+    {
       "person": "Young Gun Silver Fox",
       "role": "Hovednavn",
       "profession": "musiker",
@@ -13602,6 +13422,16 @@
       "url": "https://ab-b.dk/k/young-gun-silver-fox/",
       "source": "ab-b.dk",
       "searchKey": "young gun silver fox"
+    },
+    {
+      "person": "Miller Campbell",
+      "role": "Support",
+      "profession": "musiker",
+      "production": "Young Gun Silver Fox",
+      "venue": "Amager Bio",
+      "url": "https://ab-b.dk/k/young-gun-silver-fox/",
+      "source": "ab-b.dk",
+      "searchKey": "miller campbell"
     },
     {
       "person": "Zeke",
@@ -13614,6 +13444,36 @@
       "searchKey": "zeke"
     },
     {
+      "person": "Familieteater – En lille nisse rejste",
+      "role": "Forestilling",
+      "profession": "skuespiller",
+      "production": "Familieteater – En lille nisse rejste",
+      "venue": "Kulturstationen Vanløse",
+      "url": "https://migogkbh.dk/kalender/begivenhed/familieteater-en-lille-nisse-rejste/",
+      "source": "migogkbh.dk",
+      "searchKey": "familieteater – en lille nisse rejste"
+    },
+    {
+      "person": "Christmas Dinner & comedy night",
+      "role": "Forestilling",
+      "profession": "skuespiller",
+      "production": "Christmas Dinner & comedy night",
+      "venue": "Klampenborg",
+      "url": "https://migogkbh.dk/kalender/begivenhed/christmas-dinner-comedy-night/",
+      "source": "migogkbh.dk",
+      "searchKey": "christmas dinner & comedy night"
+    },
+    {
+      "person": "Med Monster på Eventyr – en eventyrlig juleeftermiddag hos HER!",
+      "role": "Forestilling",
+      "profession": "skuespiller",
+      "production": "Med Monster på Eventyr – en eventyrlig juleeftermiddag hos HER!",
+      "venue": "Valby",
+      "url": "https://migogkbh.dk/kalender/begivenhed/med-monster-paa-eventyr-en-eventyrlig-juleeftermiddag-hos-her/",
+      "source": "migogkbh.dk",
+      "searchKey": "med monster pa eventyr – en eventyrlig juleeftermiddag hos her!"
+    },
+    {
       "person": "Grand Comedy Night",
       "role": "Forestilling",
       "profession": "skuespiller",
@@ -13622,16 +13482,6 @@
       "url": "https://migogkbh.dk/kalender/begivenhed/grand-comedy-night-2/",
       "source": "migogkbh.dk",
       "searchKey": "grand comedy night"
-    },
-    {
-      "person": "Stand-up i staldene",
-      "role": "Forestilling",
-      "profession": "skuespiller",
-      "production": "Stand-up i staldene",
-      "venue": "Cirkusbygningen",
-      "url": "https://migogkbh.dk/kalender/begivenhed/stand-up-i-staldene/",
-      "source": "migogkbh.dk",
-      "searchKey": "stand-up i staldene"
     },
     {
       "person": "Pernille Haaland – NORDIC AF",
@@ -13664,16 +13514,6 @@
       "searchKey": "den hvide lektie: aret der gik"
     },
     {
-      "person": "Godnathistorier Til Nabolaget",
-      "role": "Forestilling",
-      "profession": "skuespiller",
-      "production": "Godnathistorier Til Nabolaget",
-      "venue": "Teateret ved Sorte Hest",
-      "url": "https://migogkbh.dk/kalender/begivenhed/godnathistorier-til-nabolaget/",
-      "source": "migogkbh.dk",
-      "searchKey": "godnathistorier til nabolaget"
-    },
-    {
       "person": "Plottwist: Impro Comedy med juleshow",
       "role": "Forestilling",
       "profession": "skuespiller",
@@ -13694,34 +13534,54 @@
       "searchKey": "confession session"
     },
     {
-      "person": "English Comedy Copenhagen: Derek Hartman, Conrad Molden, Neil Fitzpatrick",
-      "role": "Forestilling",
-      "profession": "skuespiller",
-      "production": "English Comedy Copenhagen: Derek Hartman, Conrad Molden, Neil Fitzpatrick",
-      "venue": "Indre By",
-      "url": "https://migogkbh.dk/kalender/begivenhed/english-comedy-copenhagen-derek-hartman-conrad-molden-neil-fitzpatrick/",
-      "source": "migogkbh.dk",
-      "searchKey": "english comedy copenhagen: derek hartman, conrad molden, neil fitzpatrick"
-    },
-    {
-      "person": "Tatty Macleod",
-      "role": "Forestilling",
-      "profession": "skuespiller",
-      "production": "Tatty Macleod",
+      "person": "Noah Gundersen på Hotel Cecil",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Noah Gundersen på Hotel Cecil",
       "venue": "Hotel Cecil",
-      "url": "https://migogkbh.dk/kalender/begivenhed/tatty-macleod/",
+      "url": "https://migogkbh.dk/kalender/begivenhed/noah-gundersen-paa-hotel-cecil/",
       "source": "migogkbh.dk",
-      "searchKey": "tatty macleod"
+      "searchKey": "noah gundersen pa hotel cecil"
     },
     {
-      "person": "Victor Pãtrãşcan – Stand up Comedy in broken English",
-      "role": "Forestilling",
-      "profession": "skuespiller",
-      "production": "Victor Pãtrãşcan – Stand up Comedy in broken English",
-      "venue": "Bremen Teater",
-      "url": "https://migogkbh.dk/kalender/begivenhed/victor-patrascan-stand-up-comedy-in-broken-english-2/",
+      "person": "A Crooner Christmas feat. Bobo Moreno",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "A Crooner Christmas feat. Bobo Moreno",
+      "venue": "KU.BE",
+      "url": "https://migogkbh.dk/kalender/begivenhed/a-crooner-christmas-feat-bobo-moreno/",
       "source": "migogkbh.dk",
-      "searchKey": "victor patrascan – stand up comedy in broken english"
+      "searchKey": "a crooner christmas feat. bobo moreno"
+    },
+    {
+      "person": "Nytårsbrag og afskedskoncert",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Nytårsbrag og afskedskoncert",
+      "venue": "Brøk",
+      "url": "https://migogkbh.dk/kalender/begivenhed/nytaarsbrag-og-afskedskoncert/",
+      "source": "migogkbh.dk",
+      "searchKey": "nytarsbrag og afskedskoncert"
+    },
+    {
+      "person": "Nordisk Jul med Koret SAGA",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Nordisk Jul med Koret SAGA",
+      "venue": "København Ø",
+      "url": "https://migogkbh.dk/kalender/begivenhed/nordisk-jul-med-koret-saga/",
+      "source": "migogkbh.dk",
+      "searchKey": "nordisk jul med koret saga"
+    },
+    {
+      "person": "Lystændingskoncert",
+      "role": "Koncert",
+      "profession": "musiker",
+      "production": "Lystændingskoncert",
+      "venue": "Brønshøj Vandtårn",
+      "url": "https://migogkbh.dk/kalender/begivenhed/lystaendingskoncert/",
+      "source": "migogkbh.dk",
+      "searchKey": "lystandingskoncert"
     },
     {
       "person": "SIGMUNDS JULEKONCERT",
@@ -13792,36 +13652,6 @@
       "url": "https://migogkbh.dk/kalender/begivenhed/nytaarsfest-2026-2/",
       "source": "migogkbh.dk",
       "searchKey": "nytarsfest 2026"
-    },
-    {
-      "person": "Nytår i Staldene",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "Nytår i Staldene",
-      "venue": "Cirkusbygningen",
-      "url": "https://migogkbh.dk/kalender/begivenhed/nytar-i-staldene/",
-      "source": "migogkbh.dk",
-      "searchKey": "nytar i staldene"
-    },
-    {
-      "person": "Karaoke in Purple Bar",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "Karaoke in Purple Bar",
-      "venue": "Cirkusbygningen",
-      "url": "https://migogkbh.dk/kalender/begivenhed/karaoke-in-purple-bar/",
-      "source": "migogkbh.dk",
-      "searchKey": "karaoke in purple bar"
-    },
-    {
-      "person": "Julefrokost 2026",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "Julefrokost 2026",
-      "venue": "Cirkusbygningen",
-      "url": "https://migogkbh.dk/kalender/begivenhed/julefrokost-2026/",
-      "source": "migogkbh.dk",
-      "searchKey": "julefrokost 2026"
     },
     {
       "person": "Hun Solo",
@@ -13944,16 +13774,6 @@
       "searchKey": "the chats klar til at valte vega igen"
     },
     {
-      "person": "The Harlem Spirit of Gospel i Det Ny Teater",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "The Harlem Spirit of Gospel i Det Ny Teater",
-      "venue": "Det Ny Teater",
-      "url": "https://migogkbh.dk/kalender/begivenhed/the-harlem-spirit-of-gospel-i-det-ny-teater/",
-      "source": "migogkbh.dk",
-      "searchKey": "the harlem spirit of gospel i det ny teater"
-    },
-    {
       "person": "Tysk topproducer, BUNT., fylder Poolen med episke beats",
       "role": "Koncert",
       "profession": "musiker",
@@ -13984,16 +13804,6 @@
       "searchKey": "julen, rent videnskabeligt"
     },
     {
-      "person": "Linedance Day 2026",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "Linedance Day 2026",
-      "venue": "DGI Byen",
-      "url": "https://migogkbh.dk/kalender/begivenhed/linedance-day-2026/",
-      "source": "migogkbh.dk",
-      "searchKey": "linedance day 2026"
-    },
-    {
       "person": "Støttekoncert for børn",
       "role": "Koncert",
       "profession": "musiker",
@@ -14012,16 +13822,6 @@
       "url": "https://migogkbh.dk/kalender/begivenhed/stjerneskuddet-bella-kay-giver-stor-koncert-i-koebenhavn/",
       "source": "migogkbh.dk",
       "searchKey": "stjerneskuddet bella kay giver stor koncert i kobenhavn"
-    },
-    {
-      "person": "Debbie Sings – Hotel Cecil",
-      "role": "Koncert",
-      "profession": "musiker",
-      "production": "Debbie Sings – Hotel Cecil",
-      "venue": "Hotel Cecil",
-      "url": "https://migogkbh.dk/kalender/begivenhed/debbie-sings-hotel-cecil/",
-      "source": "migogkbh.dk",
-      "searchKey": "debbie sings – hotel cecil"
     },
     {
       "person": "Bullet For My Valentine og Pendulum i K.B. Hallen",
